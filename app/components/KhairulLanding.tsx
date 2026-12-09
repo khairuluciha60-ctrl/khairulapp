@@ -665,10 +665,10 @@ export default function KhairulLanding() {
                 VIP - Paket Sebulan (Rp 500.000)
               </option>
               <option value="bulking">
-                Diet &amp; Program Tambah Berat Badan (Bulking)
+                Diet &amp; Program Tambah Berat Badan (Bulking) (Rp 50.000/sesi | Rp 300.000/bulan)
               </option>
               <option value="senior-fitness">
-                Program Kebugaran Orang Tua / Lansia
+                Program Kebugaran Orang Tua / Lansia (Rp 50.000/sesi | Rp 300.000/bulan)
               </option>
             </select>
             <textarea
